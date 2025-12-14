@@ -1,0 +1,5 @@
+fastmcp
+pandas
+pyhive
+thrift
+thrift_sasl

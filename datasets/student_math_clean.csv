@@ -1,0 +1,396 @@
+student_id,age,travel_time,study_time,absences,grade_1,grade_2,final_grade,address_type
+1,18,15 to 30 min.,2 to 5 hours,6,5,6,6,Urban
+2,17,<15 min.,2 to 5 hours,4,5,5,6,Urban
+3,15,<15 min.,2 to 5 hours,10,7,8,10,Urban
+4,15,<15 min.,5 to 10 hours,2,15,14,15,Urban
+5,16,<15 min.,2 to 5 hours,4,6,10,10,Urban
+6,16,<15 min.,2 to 5 hours,10,15,15,15,Urban
+7,16,<15 min.,2 to 5 hours,0,12,12,11,Urban
+8,17,15 to 30 min.,2 to 5 hours,6,6,5,6,Urban
+9,15,<15 min.,2 to 5 hours,0,16,18,19,Urban
+10,15,<15 min.,2 to 5 hours,0,14,15,15,Urban
+11,15,<15 min.,2 to 5 hours,0,10,8,9,Urban
+12,15,30 min. to 1 hour,5 to 10 hours,4,10,12,12,Urban
+13,15,<15 min.,<2 hours,2,14,14,14,Urban
+14,15,15 to 30 min.,2 to 5 hours,2,10,10,11,Urban
+15,15,<15 min.,5 to 10 hours,0,14,16,16,Urban
+16,16,<15 min.,<2 hours,4,14,14,14,Urban
+17,16,<15 min.,5 to 10 hours,6,13,14,14,Urban
+18,16,30 min. to 1 hour,2 to 5 hours,4,8,10,10,Urban
+19,17,<15 min.,<2 hours,16,6,5,5,Urban
+20,16,<15 min.,<2 hours,4,8,10,10,Urban
+21,15,<15 min.,2 to 5 hours,0,13,14,15,Urban
+22,15,<15 min.,<2 hours,0,12,15,15,Urban
+23,16,<15 min.,2 to 5 hours,2,15,15,16,Urban
+24,16,15 to 30 min.,2 to 5 hours,0,13,13,12,Urban
+25,15,<15 min.,5 to 10 hours,2,10,9,8,Rural
+26,16,<15 min.,<2 hours,14,6,9,8,Urban
+27,15,<15 min.,<2 hours,2,12,12,11,Urban
+28,15,<15 min.,<2 hours,4,15,16,15,Urban
+29,16,<15 min.,2 to 5 hours,4,11,11,11,Urban
+30,16,<15 min.,2 to 5 hours,16,10,12,11,Urban
+31,15,<15 min.,2 to 5 hours,0,9,11,12,Urban
+32,15,15 to 30 min.,2 to 5 hours,0,17,16,17,Urban
+33,15,<15 min.,2 to 5 hours,0,17,16,16,Rural
+34,15,<15 min.,2 to 5 hours,0,8,10,12,Urban
+35,16,<15 min.,<2 hours,0,12,14,15,Urban
+36,15,15 to 30 min.,<2 hours,0,8,7,6,Urban
+37,15,<15 min.,5 to 10 hours,2,15,16,18,Urban
+38,16,15 to 30 min.,5 to 10 hours,7,15,16,15,Rural
+39,15,<15 min.,5 to 10 hours,2,12,12,11,Rural
+40,15,<15 min.,<2 hours,8,14,13,13,Rural
+41,16,15 to 30 min.,2 to 5 hours,25,7,10,11,Urban
+42,15,<15 min.,<2 hours,8,12,12,12,Urban
+43,15,<15 min.,2 to 5 hours,2,19,18,18,Urban
+44,15,<15 min.,<2 hours,0,8,8,11,Urban
+45,16,15 to 30 min.,2 to 5 hours,14,10,10,9,Urban
+46,15,<15 min.,2 to 5 hours,8,8,8,6,Urban
+47,16,<15 min.,2 to 5 hours,12,11,12,11,Urban
+48,16,<15 min.,>10 hours,4,19,19,20,Urban
+49,15,<15 min.,2 to 5 hours,2,15,15,14,Urban
+50,15,<15 min.,2 to 5 hours,2,7,7,7,Urban
+51,16,30 min. to 1 hour,2 to 5 hours,2,12,13,13,Urban
+52,15,<15 min.,2 to 5 hours,2,11,13,13,Urban
+53,15,15 to 30 min.,<2 hours,6,11,11,10,Urban
+54,15,<15 min.,<2 hours,0,8,10,11,Urban
+55,15,<15 min.,<2 hours,6,10,13,13,Urban
+56,16,<15 min.,2 to 5 hours,8,8,9,10,Urban
+57,15,<15 min.,2 to 5 hours,0,14,15,15,Urban
+58,15,<15 min.,2 to 5 hours,4,14,15,15,Urban
+59,15,<15 min.,2 to 5 hours,2,9,10,9,Urban
+60,16,<15 min.,2 to 5 hours,2,15,16,16,Urban
+61,16,<15 min.,2 to 5 hours,6,10,11,11,Rural
+62,16,>1 hour,<2 hours,6,10,8,11,Urban
+63,16,<15 min.,2 to 5 hours,4,8,10,9,Urban
+64,16,<15 min.,5 to 10 hours,2,10,9,9,Urban
+65,15,<15 min.,2 to 5 hours,0,10,10,10,Urban
+66,16,30 min. to 1 hour,2 to 5 hours,2,16,15,15,Urban
+67,15,<15 min.,>10 hours,4,13,13,12,Urban
+68,16,<15 min.,>10 hours,4,7,7,6,Urban
+69,15,15 to 30 min.,2 to 5 hours,2,8,9,8,Rural
+70,15,15 to 30 min.,>10 hours,12,16,16,16,Rural
+71,16,15 to 30 min.,>10 hours,0,13,15,15,Urban
+72,15,<15 min.,>10 hours,0,10,10,10,Urban
+73,15,<15 min.,2 to 5 hours,2,8,6,5,Rural
+74,16,<15 min.,<2 hours,2,12,12,14,Urban
+75,16,<15 min.,2 to 5 hours,54,11,12,11,Urban
+76,15,<15 min.,2 to 5 hours,6,9,9,10,Urban
+77,15,15 to 30 min.,>10 hours,8,11,11,10,Urban
+78,16,<15 min.,>10 hours,0,11,11,11,Urban
+79,17,15 to 30 min.,<2 hours,2,8,8,10,Urban
+80,16,<15 min.,2 to 5 hours,12,5,5,5,Urban
+81,15,<15 min.,<2 hours,2,10,12,12,Urban
+82,15,<15 min.,5 to 10 hours,4,11,10,11,Urban
+83,15,<15 min.,2 to 5 hours,10,7,6,6,Urban
+84,15,15 to 30 min.,2 to 5 hours,4,15,15,15,Urban
+85,15,<15 min.,2 to 5 hours,2,9,10,10,Urban
+86,15,15 to 30 min.,2 to 5 hours,6,7,9,8,Urban
+87,16,<15 min.,2 to 5 hours,4,8,7,6,Urban
+88,15,<15 min.,5 to 10 hours,4,13,14,14,Urban
+89,16,15 to 30 min.,2 to 5 hours,12,11,10,10,Urban
+90,16,<15 min.,2 to 5 hours,18,8,6,7,Urban
+91,16,<15 min.,5 to 10 hours,0,7,7,8,Urban
+92,15,<15 min.,<2 hours,4,16,17,18,Urban
+93,16,<15 min.,2 to 5 hours,4,7,6,6,Urban
+94,16,15 to 30 min.,2 to 5 hours,0,11,10,10,Urban
+95,15,<15 min.,>10 hours,6,11,13,14,Urban
+96,15,15 to 30 min.,>10 hours,2,7,10,10,Rural
+97,16,15 to 30 min.,<2 hours,2,11,15,15,Rural
+98,16,<15 min.,2 to 5 hours,2,8,9,10,Urban
+99,16,<15 min.,<2 hours,6,11,14,14,Urban
+100,16,<15 min.,5 to 10 hours,0,7,9,8,Urban
+101,16,<15 min.,<2 hours,14,7,7,5,Urban
+102,16,<15 min.,5 to 10 hours,0,16,17,17,Urban
+103,15,<15 min.,<2 hours,4,10,13,14,Urban
+104,15,15 to 30 min.,2 to 5 hours,26,7,6,6,Urban
+105,15,<15 min.,2 to 5 hours,0,16,18,18,Urban
+106,15,<15 min.,>10 hours,10,10,11,11,Urban
+107,15,<15 min.,>10 hours,8,7,8,8,Urban
+108,16,<15 min.,5 to 10 hours,2,16,18,18,Urban
+109,15,>1 hour,>10 hours,6,10,13,13,Rural
+110,16,<15 min.,5 to 10 hours,4,14,15,16,Urban
+111,15,<15 min.,<2 hours,6,18,19,19,Urban
+112,16,<15 min.,5 to 10 hours,0,7,10,10,Rural
+113,16,<15 min.,2 to 5 hours,6,10,13,13,Urban
+114,15,<15 min.,<2 hours,10,18,19,19,Urban
+115,15,<15 min.,2 to 5 hours,8,9,9,9,Rural
+116,16,<15 min.,2 to 5 hours,2,15,15,16,Urban
+117,15,15 to 30 min.,2 to 5 hours,2,11,13,14,Urban
+118,16,15 to 30 min.,<2 hours,0,13,14,13,Urban
+119,17,30 min. to 1 hour,2 to 5 hours,20,9,7,8,Rural
+120,15,<15 min.,<2 hours,6,14,13,13,Urban
+121,15,<15 min.,2 to 5 hours,2,16,15,15,Urban
+122,15,<15 min.,>10 hours,6,16,14,15,Urban
+123,16,15 to 30 min.,2 to 5 hours,2,13,13,13,Urban
+124,16,<15 min.,<2 hours,18,14,11,13,Urban
+125,16,<15 min.,2 to 5 hours,0,8,7,8,Urban
+126,15,<15 min.,<2 hours,0,13,13,12,Urban
+127,15,<15 min.,2 to 5 hours,0,7,10,11,Urban
+128,19,<15 min.,2 to 5 hours,2,7,8,9,Urban
+129,18,<15 min.,<2 hours,0,7,4,0,Rural
+130,16,<15 min.,<2 hours,8,18,18,18,Rural
+131,15,15 to 30 min.,5 to 10 hours,0,12,0,0,Rural
+132,15,30 min. to 1 hour,<2 hours,0,8,0,0,Urban
+133,17,<15 min.,<2 hours,12,10,13,12,Urban
+134,16,<15 min.,<2 hours,16,12,11,11,Urban
+135,15,>1 hour,2 to 5 hours,0,9,0,0,Rural
+136,15,<15 min.,5 to 10 hours,0,11,0,0,Urban
+137,17,30 min. to 1 hour,2 to 5 hours,0,10,0,0,Rural
+138,16,15 to 30 min.,<2 hours,0,4,0,0,Urban
+139,16,<15 min.,2 to 5 hours,0,14,12,12,Urban
+140,15,15 to 30 min.,<2 hours,0,16,16,15,Urban
+141,15,15 to 30 min.,>10 hours,0,7,9,0,Urban
+142,16,15 to 30 min.,<2 hours,8,9,9,9,Urban
+143,15,<15 min.,5 to 10 hours,2,9,11,11,Urban
+144,16,<15 min.,<2 hours,2,14,14,13,Urban
+145,17,<15 min.,<2 hours,0,5,0,0,Urban
+146,15,<15 min.,2 to 5 hours,0,8,11,11,Urban
+147,15,<15 min.,2 to 5 hours,0,6,7,0,Urban
+148,15,<15 min.,2 to 5 hours,2,10,11,11,Urban
+149,16,<15 min.,<2 hours,0,7,6,0,Urban
+150,15,>1 hour,<2 hours,0,8,9,10,Urban
+151,18,<15 min.,<2 hours,0,6,5,0,Urban
+152,16,<15 min.,<2 hours,6,12,13,14,Urban
+153,15,15 to 30 min.,5 to 10 hours,8,10,10,10,Rural
+154,19,<15 min.,<2 hours,0,5,0,0,Urban
+155,17,<15 min.,<2 hours,0,11,11,12,Urban
+156,15,<15 min.,2 to 5 hours,2,11,8,8,Rural
+157,17,<15 min.,<2 hours,8,16,12,13,Rural
+158,18,30 min. to 1 hour,<2 hours,6,9,8,10,Rural
+159,16,30 min. to 1 hour,<2 hours,2,17,15,15,Rural
+160,16,<15 min.,2 to 5 hours,4,10,12,12,Urban
+161,17,15 to 30 min.,<2 hours,0,7,6,0,Rural
+162,15,15 to 30 min.,2 to 5 hours,6,5,9,7,Rural
+163,16,15 to 30 min.,<2 hours,0,7,0,0,Urban
+164,17,<15 min.,<2 hours,2,10,10,10,Urban
+165,17,>1 hour,2 to 5 hours,0,5,8,7,Rural
+166,16,15 to 30 min.,<2 hours,16,12,11,12,Urban
+167,16,<15 min.,2 to 5 hours,4,10,10,10,Urban
+168,16,<15 min.,2 to 5 hours,0,14,15,16,Urban
+169,16,<15 min.,2 to 5 hours,0,6,7,0,Urban
+170,16,<15 min.,2 to 5 hours,0,14,14,14,Urban
+171,16,30 min. to 1 hour,<2 hours,0,6,5,0,Urban
+172,16,15 to 30 min.,2 to 5 hours,2,13,15,16,Urban
+173,17,<15 min.,2 to 5 hours,0,13,11,10,Urban
+174,16,<15 min.,2 to 5 hours,0,8,7,0,Urban
+175,16,15 to 30 min.,2 to 5 hours,4,10,11,9,Urban
+176,17,15 to 30 min.,2 to 5 hours,4,10,9,9,Urban
+177,16,15 to 30 min.,2 to 5 hours,2,13,13,11,Urban
+178,17,<15 min.,2 to 5 hours,4,6,5,6,Urban
+179,16,<15 min.,<2 hours,10,10,8,9,Rural
+180,17,<15 min.,2 to 5 hours,4,10,10,11,Urban
+181,16,<15 min.,2 to 5 hours,10,9,8,8,Urban
+182,16,<15 min.,2 to 5 hours,2,12,13,12,Urban
+183,17,<15 min.,2 to 5 hours,0,16,17,17,Urban
+184,17,<15 min.,2 to 5 hours,56,9,9,8,Urban
+185,16,<15 min.,2 to 5 hours,14,12,13,12,Urban
+186,17,<15 min.,2 to 5 hours,12,12,12,11,Urban
+187,16,<15 min.,<2 hours,2,11,12,11,Urban
+188,16,<15 min.,2 to 5 hours,0,15,15,15,Urban
+189,17,<15 min.,2 to 5 hours,6,8,7,9,Urban
+190,17,<15 min.,2 to 5 hours,4,8,9,10,Rural
+191,16,<15 min.,2 to 5 hours,10,11,12,13,Urban
+192,17,<15 min.,2 to 5 hours,0,8,8,9,Urban
+193,17,15 to 30 min.,2 to 5 hours,12,7,8,8,Urban
+194,16,<15 min.,<2 hours,8,8,9,10,Rural
+195,16,15 to 30 min.,<2 hours,0,13,14,14,Urban
+196,17,<15 min.,2 to 5 hours,0,14,15,15,Urban
+197,17,<15 min.,<2 hours,4,17,15,16,Urban
+198,16,30 min. to 1 hour,<2 hours,8,9,9,10,Rural
+199,17,15 to 30 min.,<2 hours,24,18,18,18,Urban
+200,16,<15 min.,2 to 5 hours,0,9,9,10,Urban
+201,16,<15 min.,2 to 5 hours,2,16,16,16,Urban
+202,16,<15 min.,2 to 5 hours,6,8,10,10,Urban
+203,17,<15 min.,2 to 5 hours,4,9,9,10,Urban
+204,17,<15 min.,<2 hours,18,7,6,6,Rural
+205,16,15 to 30 min.,>10 hours,6,10,10,11,Rural
+206,17,<15 min.,5 to 10 hours,28,10,9,9,Urban
+207,16,<15 min.,2 to 5 hours,5,7,7,7,Urban
+208,16,<15 min.,2 to 5 hours,10,11,12,13,Urban
+209,16,15 to 30 min.,<2 hours,6,9,9,10,Urban
+210,17,15 to 30 min.,5 to 10 hours,6,7,7,7,Rural
+211,19,<15 min.,>10 hours,10,8,8,8,Urban
+212,17,<15 min.,2 to 5 hours,13,12,12,13,Urban
+213,16,<15 min.,2 to 5 hours,0,12,13,14,Urban
+214,18,<15 min.,2 to 5 hours,15,6,7,8,Urban
+215,17,<15 min.,<2 hours,12,8,10,10,Rural
+216,17,15 to 30 min.,2 to 5 hours,2,14,15,15,Urban
+217,17,<15 min.,2 to 5 hours,22,6,6,4,Urban
+218,18,<15 min.,2 to 5 hours,13,6,6,8,Urban
+219,17,15 to 30 min.,<2 hours,3,7,7,8,Urban
+220,17,<15 min.,5 to 10 hours,4,9,10,10,Urban
+221,17,15 to 30 min.,2 to 5 hours,2,6,6,6,Rural
+222,17,<15 min.,5 to 10 hours,0,6,5,0,Urban
+223,16,<15 min.,2 to 5 hours,2,16,16,17,Urban
+224,18,15 to 30 min.,2 to 5 hours,0,12,13,13,Urban
+225,16,<15 min.,5 to 10 hours,0,13,13,14,Urban
+226,18,<15 min.,2 to 5 hours,16,9,8,7,Rural
+227,17,<15 min.,2 to 5 hours,10,16,15,15,Urban
+228,17,<15 min.,2 to 5 hours,2,12,11,12,Urban
+229,18,>1 hour,2 to 5 hours,14,10,8,9,Urban
+230,17,15 to 30 min.,5 to 10 hours,10,12,10,12,Urban
+231,17,<15 min.,2 to 5 hours,14,13,13,14,Urban
+232,17,15 to 30 min.,2 to 5 hours,4,11,11,11,Rural
+233,17,<15 min.,2 to 5 hours,14,11,9,9,Urban
+234,16,<15 min.,2 to 5 hours,2,14,13,13,Urban
+235,16,15 to 30 min.,2 to 5 hours,18,9,7,6,Urban
+236,16,15 to 30 min.,5 to 10 hours,10,11,9,10,Urban
+237,17,<15 min.,2 to 5 hours,4,14,13,13,Urban
+238,16,<15 min.,<2 hours,20,13,12,12,Urban
+239,17,30 min. to 1 hour,2 to 5 hours,2,13,11,11,Rural
+240,18,<15 min.,2 to 5 hours,0,7,7,0,Urban
+241,17,15 to 30 min.,2 to 5 hours,14,12,12,12,Urban
+242,17,15 to 30 min.,2 to 5 hours,2,10,11,12,Rural
+243,16,<15 min.,<2 hours,0,6,0,0,Urban
+244,16,<15 min.,<2 hours,0,13,12,12,Urban
+245,18,15 to 30 min.,5 to 10 hours,0,7,0,0,Urban
+246,16,30 min. to 1 hour,<2 hours,6,18,18,18,Urban
+247,17,15 to 30 min.,<2 hours,4,12,12,13,Urban
+248,22,<15 min.,<2 hours,16,6,8,8,Urban
+249,18,<15 min.,2 to 5 hours,8,3,5,5,Rural
+250,16,<15 min.,<2 hours,0,13,15,15,Urban
+251,18,15 to 30 min.,<2 hours,0,6,8,8,Urban
+252,16,30 min. to 1 hour,2 to 5 hours,6,7,10,10,Urban
+253,18,<15 min.,<2 hours,4,6,9,8,Urban
+254,16,15 to 30 min.,<2 hours,0,8,9,8,Rural
+255,17,<15 min.,<2 hours,0,8,12,12,Rural
+256,17,15 to 30 min.,<2 hours,2,7,9,8,Urban
+257,17,<15 min.,>10 hours,6,14,12,13,Urban
+258,19,<15 min.,2 to 5 hours,12,11,11,11,Urban
+259,18,<15 min.,2 to 5 hours,8,15,14,14,Urban
+260,17,<15 min.,>10 hours,0,10,9,0,Urban
+261,18,<15 min.,2 to 5 hours,21,17,18,18,Urban
+262,18,<15 min.,2 to 5 hours,2,8,8,8,Urban
+263,18,<15 min.,5 to 10 hours,1,13,12,12,Rural
+264,17,<15 min.,5 to 10 hours,4,10,9,9,Urban
+265,18,<15 min.,5 to 10 hours,0,9,10,0,Urban
+266,18,15 to 30 min.,2 to 5 hours,13,17,17,17,Rural
+267,17,<15 min.,2 to 5 hours,2,9,9,10,Urban
+268,18,15 to 30 min.,2 to 5 hours,8,12,10,11,Rural
+269,18,<15 min.,2 to 5 hours,10,10,9,10,Urban
+270,18,15 to 30 min.,2 to 5 hours,0,6,0,0,Rural
+271,19,<15 min.,2 to 5 hours,15,9,9,9,Urban
+272,18,<15 min.,>10 hours,4,15,14,14,Urban
+273,18,15 to 30 min.,2 to 5 hours,2,11,11,11,Urban
+274,17,<15 min.,2 to 5 hours,2,15,14,14,Rural
+275,17,15 to 30 min.,2 to 5 hours,2,10,10,10,Urban
+276,17,15 to 30 min.,2 to 5 hours,6,12,12,12,Urban
+277,18,15 to 30 min.,2 to 5 hours,75,10,9,9,Rural
+278,18,15 to 30 min.,<2 hours,22,9,9,9,Urban
+279,18,<15 min.,2 to 5 hours,15,9,8,8,Urban
+280,18,15 to 30 min.,<2 hours,8,10,11,10,Urban
+281,17,15 to 30 min.,<2 hours,30,8,8,8,Urban
+282,17,<15 min.,<2 hours,19,11,9,10,Urban
+283,18,15 to 30 min.,>10 hours,1,12,12,12,Rural
+284,18,15 to 30 min.,2 to 5 hours,4,8,9,10,Urban
+285,17,<15 min.,2 to 5 hours,4,10,9,11,Urban
+286,17,<15 min.,2 to 5 hours,2,12,10,11,Urban
+287,18,<15 min.,5 to 10 hours,5,18,18,19,Urban
+288,17,<15 min.,5 to 10 hours,6,13,12,12,Urban
+289,18,<15 min.,5 to 10 hours,6,15,14,14,Urban
+290,18,<15 min.,2 to 5 hours,9,15,13,15,Urban
+291,18,<15 min.,2 to 5 hours,11,12,11,11,Urban
+292,17,<15 min.,5 to 10 hours,0,15,15,15,Urban
+293,18,<15 min.,2 to 5 hours,12,12,12,13,Urban
+294,17,15 to 30 min.,>10 hours,6,18,18,18,Rural
+295,18,15 to 30 min.,5 to 10 hours,8,14,13,14,Rural
+296,17,<15 min.,<2 hours,4,14,12,11,Urban
+297,19,15 to 30 min.,2 to 5 hours,0,10,9,0,Urban
+298,18,15 to 30 min.,2 to 5 hours,10,10,8,8,Urban
+299,18,<15 min.,>10 hours,0,14,13,14,Urban
+300,18,<15 min.,<2 hours,5,16,15,16,Urban
+301,18,<15 min.,2 to 5 hours,14,12,10,11,Urban
+302,17,15 to 30 min.,<2 hours,0,11,11,10,Urban
+303,17,15 to 30 min.,5 to 10 hours,0,15,12,14,Urban
+304,17,<15 min.,>10 hours,0,17,17,18,Urban
+305,19,<15 min.,2 to 5 hours,20,15,14,13,Urban
+306,18,<15 min.,2 to 5 hours,8,14,12,12,Urban
+307,20,<15 min.,<2 hours,0,17,18,18,Urban
+308,19,15 to 30 min.,<2 hours,38,8,9,8,Urban
+309,19,<15 min.,2 to 5 hours,0,15,12,12,Rural
+310,19,<15 min.,2 to 5 hours,18,12,10,10,Urban
+311,19,<15 min.,2 to 5 hours,0,9,9,0,Urban
+312,19,30 min. to 1 hour,2 to 5 hours,20,14,12,13,Urban
+313,19,<15 min.,2 to 5 hours,3,13,11,11,Urban
+314,19,15 to 30 min.,2 to 5 hours,22,13,10,11,Urban
+315,19,<15 min.,5 to 10 hours,14,15,13,13,Urban
+316,19,<15 min.,5 to 10 hours,40,13,11,11,Rural
+317,18,15 to 30 min.,2 to 5 hours,0,8,8,0,Urban
+318,18,<15 min.,5 to 10 hours,9,9,10,9,Urban
+319,17,<15 min.,5 to 10 hours,0,11,11,10,Rural
+320,18,<15 min.,2 to 5 hours,2,11,11,11,Urban
+321,17,<15 min.,2 to 5 hours,23,13,13,13,Urban
+322,17,<15 min.,2 to 5 hours,12,11,9,9,Urban
+323,17,<15 min.,5 to 10 hours,3,11,11,11,Rural
+324,17,<15 min.,5 to 10 hours,1,12,14,15,Urban
+325,17,15 to 30 min.,5 to 10 hours,0,16,15,15,Urban
+326,18,<15 min.,5 to 10 hours,3,9,12,11,Urban
+327,17,<15 min.,<2 hours,3,14,15,16,Urban
+328,17,>1 hour,<2 hours,8,11,10,10,Rural
+329,17,<15 min.,5 to 10 hours,7,10,9,9,Urban
+330,17,15 to 30 min.,5 to 10 hours,4,14,14,14,Urban
+331,18,<15 min.,>10 hours,2,9,8,8,Urban
+332,17,<15 min.,5 to 10 hours,7,12,14,14,Rural
+333,18,<15 min.,2 to 5 hours,0,7,0,0,Urban
+334,18,<15 min.,2 to 5 hours,0,8,8,0,Urban
+335,18,15 to 30 min.,>10 hours,0,10,9,0,Rural
+336,17,<15 min.,5 to 10 hours,16,16,15,15,Urban
+337,19,<15 min.,5 to 10 hours,12,14,13,13,Rural
+338,17,<15 min.,2 to 5 hours,0,7,8,0,Urban
+339,18,<15 min.,>10 hours,7,16,15,17,Urban
+340,17,<15 min.,2 to 5 hours,4,9,10,10,Rural
+341,19,<15 min.,5 to 10 hours,4,11,12,11,Urban
+342,18,<15 min.,2 to 5 hours,0,10,10,0,Urban
+343,18,<15 min.,2 to 5 hours,11,16,15,15,Urban
+344,17,<15 min.,2 to 5 hours,0,9,8,0,Urban
+345,18,<15 min.,5 to 10 hours,4,11,10,10,Urban
+346,18,<15 min.,5 to 10 hours,7,13,13,14,Urban
+347,18,<15 min.,5 to 10 hours,9,16,15,16,Rural
+348,18,<15 min.,5 to 10 hours,0,10,10,9,Urban
+349,17,<15 min.,5 to 10 hours,0,13,15,15,Urban
+350,18,15 to 30 min.,<2 hours,10,11,13,13,Rural
+351,19,30 min. to 1 hour,2 to 5 hours,8,8,7,8,Rural
+352,17,15 to 30 min.,2 to 5 hours,2,13,13,13,Urban
+353,18,<15 min.,<2 hours,7,8,7,8,Urban
+354,19,30 min. to 1 hour,<2 hours,4,8,8,8,Rural
+355,17,15 to 30 min.,2 to 5 hours,4,13,11,11,Rural
+356,18,<15 min.,2 to 5 hours,0,10,9,9,Urban
+357,17,15 to 30 min.,2 to 5 hours,4,12,13,13,Rural
+358,17,15 to 30 min.,2 to 5 hours,2,12,12,11,Urban
+359,18,15 to 30 min.,<2 hours,4,10,10,10,Urban
+360,18,15 to 30 min.,5 to 10 hours,0,18,16,16,Urban
+361,18,30 min. to 1 hour,2 to 5 hours,0,13,13,13,Rural
+362,18,15 to 30 min.,2 to 5 hours,2,13,12,12,Rural
+363,18,15 to 30 min.,2 to 5 hours,0,11,11,10,Urban
+364,17,<15 min.,2 to 5 hours,0,16,15,15,Urban
+365,17,15 to 30 min.,2 to 5 hours,0,12,11,12,Rural
+366,18,15 to 30 min.,2 to 5 hours,4,10,10,10,Rural
+367,18,15 to 30 min.,5 to 10 hours,0,13,13,13,Urban
+368,17,30 min. to 1 hour,<2 hours,0,7,6,0,Rural
+369,18,15 to 30 min.,<2 hours,0,11,10,10,Urban
+370,18,30 min. to 1 hour,2 to 5 hours,10,14,12,11,Rural
+371,19,15 to 30 min.,2 to 5 hours,4,7,7,9,Urban
+372,18,30 min. to 1 hour,<2 hours,3,14,12,12,Rural
+373,17,<15 min.,5 to 10 hours,8,13,11,11,Urban
+374,17,<15 min.,<2 hours,14,6,5,5,Rural
+375,18,15 to 30 min.,5 to 10 hours,0,19,18,19,Rural
+376,18,>1 hour,5 to 10 hours,2,8,8,10,Rural
+377,20,15 to 30 min.,5 to 10 hours,4,15,14,15,Urban
+378,18,<15 min.,2 to 5 hours,4,8,9,10,Rural
+379,18,<15 min.,2 to 5 hours,0,15,15,15,Urban
+380,17,<15 min.,2 to 5 hours,17,10,10,10,Rural
+381,18,<15 min.,2 to 5 hours,4,15,14,14,Urban
+382,18,15 to 30 min.,<2 hours,5,7,6,7,Rural
+383,17,15 to 30 min.,2 to 5 hours,2,11,11,10,Urban
+384,19,15 to 30 min.,<2 hours,0,6,5,0,Rural
+385,18,15 to 30 min.,<2 hours,14,6,5,5,Rural
+386,18,15 to 30 min.,5 to 10 hours,2,10,9,10,Rural
+387,18,30 min. to 1 hour,<2 hours,7,6,5,6,Rural
+388,19,<15 min.,5 to 10 hours,0,7,5,0,Rural
+389,18,<15 min.,2 to 5 hours,0,7,9,8,Urban
+390,18,15 to 30 min.,2 to 5 hours,0,6,5,0,Urban
+391,20,<15 min.,2 to 5 hours,11,9,9,9,Urban
+392,17,15 to 30 min.,<2 hours,3,14,16,16,Urban
+393,21,<15 min.,<2 hours,3,10,8,7,Rural
+394,18,30 min. to 1 hour,<2 hours,0,11,12,10,Rural
+395,19,<15 min.,<2 hours,5,8,9,9,Urban

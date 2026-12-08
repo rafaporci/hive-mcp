@@ -1,7 +1,7 @@
 
 {
   "servers": {
-    "math-students-mcp": {
+    "customer-orders-catalog-mcp": {
       "type": "http",
       "url": "http://127.0.0.1:8000/mcp"
     }
